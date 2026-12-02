@@ -1,0 +1,8 @@
+{
+  "name": "Pardis AI Suite - پلتفرم هوش مصنوعی و مدیریت کسب‌وکار",
+  "description": "سامانه جامع هوش مصنوعی و مدیریت کسب‌وکار پردیس با قابلیت تولید محتوا، دستیار هوشمند، مدیریت پروژه و CRM",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
